@@ -1,0 +1,14 @@
+# Compiled C programs
+*.o
+*.out
+*.exe
+a.out
+
+# Debug symbols and temporary files
+*.stackdump
+*.tmp
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
