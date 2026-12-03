@@ -1,46 +1,61 @@
 # C Programming
 
-My beginner-friendly C programming learning journal. Each program is numbered and focuses on a specific concept.
+A structured learning journal for my C programming journey. Programs are numbered by topic, with clear examples and practical exercises.
 
-## Progress
+## Lessons
 
-| No. | Topic | File | Status |
+| No. | Topic | Source file | Status |
 |---:|---|---|---|
-| 01 | Hello World and basic program structure | [01_hello_world.c](./01_hello_world.c) | Added |
-| 02 | Variables, data types, printf, and scanf | [02_variables_input_output.c](./02_variables_input_output.c) | Added |
-| 03 | Operators and expressions | — | Upcoming |
-| 04 | Conditional statements | — | Upcoming |
-| 05 | Loops | — | Upcoming |
+| 01 | Hello World and program structure | [01_hello_world.c](./01_hello_world.c) | Added |
+| 02 | Variables, data types, input and output | [02_variables_input_output.c](./02_variables_input_output.c) | Added |
+| 03 | Arithmetic, relational, logical and assignment operators | [03_operators.c](./03_operators.c) | Added |
+| 04 | Conditional statements (if, else, switch) | — | Upcoming |
+| 05 | Loops (for, while, do-while) | — | Upcoming |
 | 06 | Arrays and strings | — | Upcoming |
 | 07 | Functions | — | Upcoming |
 | 08 | Pointers | — | Upcoming |
 | 09 | Structures and file handling | — | Upcoming |
 
-## How to Run
+## How to Compile and Run
 
-Compile a C file with GCC:
+Make sure a C compiler such as GCC is installed.
+
+Compile:
 
 ```bash
-gcc 01_hello_world.c -o hello
+gcc 03_operators.c -o operators
 ```
 
 Run on Linux/macOS:
 
 ```bash
-./hello
+./operators
 ```
 
-On Windows:
+Run on Windows:
 
 ```bash
-hello.exe
+operators.exe
 ```
 
-## Practice Guidelines
-- Understand the problem before coding.
-- Write and run the program yourself.
-- Test normal and edge-case inputs.
-- Add short comments when they improve clarity.
-- Commit completed exercises with meaningful messages.
+You can replace the source filename with any lesson file.
 
-This folder records my learning progress; topics marked upcoming are not yet completed.
+## Learning Checklist
+
+- [x] Write and run a basic C program
+- [x] Use variables and basic input/output
+- [x] Practise common operators
+- [ ] Make decisions with conditions
+- [ ] Repeat tasks using loops
+- [ ] Organize code with functions
+- [ ] Work with arrays, strings and pointers
+
+## Practice Guidelines
+
+1. Read the problem and understand the expected output.
+2. Try writing the solution independently.
+3. Compile and run the program.
+4. Test more than one input where applicable.
+5. Keep code readable and use meaningful commit messages.
+
+This repository reflects my actual learning progress. Topics marked **Upcoming** have not been completed yet.
